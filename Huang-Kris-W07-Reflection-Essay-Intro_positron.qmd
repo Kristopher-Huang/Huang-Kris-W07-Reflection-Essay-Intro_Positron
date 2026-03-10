@@ -1,0 +1,92 @@
+---
+title: "Huang-Kris-W07-Reflection-Essay-Intro_positron"
+author: "Kris Huang"
+date: today
+date-format: "MMMM D, YYYY"
+format:
+  html: 
+    toc: true
+    toc-depth: 4
+    toc-location: right-body
+    number-sections: true
+    code-line-numbers: true
+    code-fold: false
+    code-link: true
+    embed-resources: true
+    df-print: paged
+editor: visual
+execute: 
+  freeze: auto
+  warning: false
+  error: true
+---
+
+# What I liked about Positron
+
+After watching through the videos shown in Steps 1 and 3, I have listed what I liked about Positron and described them below.
+
+## Interpreter Selection
+
+On the Positron interface, in the **upper-right corner**, **you can see which interpreter is currently being used**. If you click it, it will allow you to **see a list of supported interpreters that are available that you can use when starting a new session**. For example, if you have Python downloaded, you can see a list of versions for Python. This is helpful for when you **work in data science and need to do programming with a specific version of a certain platform or need to switch between said platform and R**. RStudio doesn't seem to have such a feature and probably only uses the most recent version of the compatible platforms. What would make this more interesting is **if it supported other languages like C++ or Java**. That way, you can use all sorts of languages on a single platform, making it very versatile.
+
+## The Activity Bar
+
+The left side of the interface contains the **Activity Bar**, which contains the following:
+
+-   Explorer
+
+-   Search
+
+-   Chat (AI assistant)
+
+-   Source control
+
+-   Run and Debug
+
+-   Remote explorer
+
+-   Extensions
+
+-   Testing
+
+-   GitHub
+
+-   Postit publisher
+
+This feature provides **easy access to Positron's other features and options**. The main advantage this provides is that **it reduces clutter and provides more space for the important parts such as the editor and display on the right side**. The most noticeable features to me are the **search bar**, the **Positron Assistant**, and **GitHub tab**. The search bar allows you to **look for anything specific in the open documents**, which can be helpful if it's a long one with many lines. The Positron assistant is still under development, but from what I've seen, it **provides guidance and suggestions when writing**, which makes it easier to stay on track and not get lost, and can **create code blocks based on the prompts you give it**, which is helpful if you're stuck trying to figure out what to do. The GitHub tab **establishes right off the bat that you can connect to GitHub and should make access and utilizing its features easier, such as opening a Git repository**.
+
+## Positron Assistant
+
+As mentioned above, Positron Assistant seems very useful as it can **offer guidance and suggestions while writing**. It also allows you to **enter a prompt and it can create a code block for you**, even being able to create plots and graphs. It also takes specifics into account and will **load the required packages and utilize the appropriate functions and values**. You can even choose to **add context** such as uploading a file to further improve the output.
+
+Perhaps the most useful thing you can do with the AI assistant is **error correction**. One of the most frustrating things in coding is **getting an error**, **but not knowing why it's happening**. If you paste and describe the error in the AI assistant, it will tell you what's wrong and offer a correction. This feature alone makes the AI assistant a lifesaver.
+
+While this feature isn't perfect as it says it's still under development, I still think it's a powerful and useful tool. RStudio **doesn't have an AI assistant,** which means you have to look up and write the codes manually without built-in AI assistance and look up any errors to find a solution, though a search engine's own AI can also provide a solution to the problems. Positron's built-in AI assistant makes things more convenient by making it quicker to access and correct.
+
+------------------------------------------------------------------------
+
+# Using AI in Positron
+
+## Ways you can use AI in Positron
+
+As mentioned above when I described features I liked about Positron, the Positron Assistant AI feature allows you to make several things easier for you when working in Positron. Among them include **providing suggestions as you write**, **creating code blocks based on a prompt you enter into it**, and **provide solutions to any errors you encounter**. Suggestions can be helpful if you **use certain functions frequently or if you would like to see what options you can use**, creating coding blocks from prompts are helpful for if **you're not sure where to start or how to do certain things**, and providing solutions for errors is helpful for if **you don't know what's causing an error and how to fix it**. The Step 4 video showed off some other ways you can use AI in Positron.
+
+When debugging a code, **an error can be copied and pasted into the AI and it will note what you did wrong and show a correction**. You can then test the code with the change and see the result to verify that it works. However, **it also gives you the option to view a comparison between the initial code and the AI-suggested change**, so you can see the differences and/or reject the change if you wish.
+
+The AI Assistant can also be used to **improve on a plot's code**. For example, if your plot looks bland, you can bring up the Assistant Prompt (clicking in a code block and pressing "**CTRL + I**" on Windows) and enter a suggestion such as labeling outliers. The AI will **generate a suggestion that you can look over, test, and choose to apply or reject the change**. You can make more specific requests such as making the plot a specific type, applying specific colors, or even create multiple plots with one dataset.
+
+**Databot** is a feature intended for experienced users for data analysis. Unlike Positron Assistant, it's **built specifically for exploratory data analysis** while Positron Assistant is a **coding assistant**. With Databot, you can **combine files and explore the data**. It will **look for available files**, **generate codes you can choose to run**, and **generate results**, which includes **charts**, **visualizations**, and **summaries**. One thing to note is that Databot is **autonomous**, so it will **automatically generate codes and run them**. Sometimes, the codes it generates may run into errors, which it will automatically look for solutions for. Once you have the results, you can ask further questions such as why the outliers exist and have Databot analyze the data again and come up with explanations.
+
+## AI Tools that I set up
+
+Currently, I only have **Positron Assistant** set up, which I did by signing in to GitHub Copilot as the provider. Positron Assistant is probably the most beneficial to me right now because it can **help me out with answering questions I'm having trouble with when doing an assignment**. Additionally, if **there's an error and I don't know why it's happening**, **it will provide an answer and correction**. While it isn't perfect, it can **give me an idea of what I'm supposed to do and I can modify the result it provides me with so that it suits my tastes**.
+
+## About GitHub Copilot
+
+Below is a screenshot that shows that I am accepted into the education program.
+
+![](images/clipboard-1223332862.png)
+
+## What's helpful or distracting about GitHub Copilot?
+
+GitHub Copilot seems **pretty effective** at answering my questions. It provided **step-by-step solutions and options I can use to solve my problem**, similar to other AI platforms. It also allows the **attaching of repositories and files to add context to the question** in order to get a more detail and effective answer. As for distractions, there is none since the interface is **pretty clear** with icons and bars off to the sides. The left bar can also be minimized if needed.
